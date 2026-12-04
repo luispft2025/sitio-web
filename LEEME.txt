@@ -1,0 +1,7 @@
+Sitio web de PF Trade & Logistics
+=================================
+Para publicarlo: arrastra esta carpeta completa a https://app.netlify.com/drop
+(la guía paso a paso está en el documento compartido en Claude).
+
+Antes de subirla, agrega a esta misma carpeta el brochure exportado en PDF
+con el nombre exacto: brochure-pf-trade-logistics.pdf
